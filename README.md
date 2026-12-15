@@ -11,7 +11,7 @@ Requires Node 22.12 or greater, and [`snapcraft`](https://snapcraft.io).
 
 ## Quick Start
 
-The easiest way is to use [Electron Forge](https://electronforge.io) and enable the `snap` maker.
+The easiest way is to use [Electron Forge](https://forge.electronjs.org/) and enable the `snap` maker.
 
 To use this as a standalone CLI, install `electron-installer-snap` to your project:
 
